@@ -64,7 +64,7 @@ class Negar:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Negar-Erfani&theme=tokyonight&border=a18cd1" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Negar-Erfani&theme=tokyo-night&border_color=a18cd1&line=a18cd1&point=fbc2eb&area=true&area_color=a18cd1&radius=6" alt="Negar Erfani's GitHub Activity Graph" />
 </div>
 
 ---
