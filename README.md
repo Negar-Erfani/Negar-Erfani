@@ -58,13 +58,13 @@ class Negar:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Negar-Erfani&show_icons=true&theme=tokyonight&border_color=a18cd1&hide_border=false&count_private=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Negar-Erfani&layout=compact&theme=tokyonight&border_color=a18cd1" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Negar-Erfani&show_icons=true&theme=tokyonight&border_color=a18cd1&hide_border=false&count_private=true&card_width=460&border_radius=6" width="58%" />&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Negar-Erfani&layout=donut&theme=tokyonight&border_color=a18cd1&border_radius=6" width="40%" />
 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Negar-Erfani&theme=tokyo-night&border_color=a18cd1&line=a18cd1&point=fbc2eb&area=true&area_color=a18cd1&radius=6" alt="Negar Erfani's GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Negar-Erfani&theme=tokyo-night&border_color=a18cd1&line=a18cd1&point=fbc2eb&area=true&area_color=a18cd1&radius=6&height=320" alt="Negar Erfani's GitHub Activity Graph" width="99%" />
 </div>
 
 ---
