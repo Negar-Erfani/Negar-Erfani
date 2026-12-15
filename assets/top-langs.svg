@@ -1,0 +1,39 @@
+<svg width="350" height="215" viewBox="0 0 350 215" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId">
+  <title id="titleId">Most Used Languages</title>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #70a5fd;
+    }
+    .lang-name {
+      font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #38bdae;
+    }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="349" height="214" fill="#1a1b27" stroke="#a18cd1" stroke-opacity="1" />
+  <text x="25" y="35" class="header">Most Used Languages</text>
+  <g data-testid="lang-legend">
+    <g transform="translate(25, 77.0)">
+      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
+      <text x="16" y="10" class="lang-name">C++ 57.83%</text>
+    </g>
+    <g transform="translate(25, 105.0)">
+      <circle cx="5" cy="6" r="5" fill="#7355dd" />
+      <text x="16" y="10" class="lang-name">C# 38.38%</text>
+    </g>
+    <g transform="translate(25, 133.0)">
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <text x="16" y="10" class="lang-name">Python 3.08%</text>
+    </g>
+    <g transform="translate(25, 161.0)">
+      <circle cx="5" cy="6" r="5" fill="#a18cd1" />
+      <text x="16" y="10" class="lang-name">QMake 0.71%</text>
+    </g>
+  </g>
+  <g data-testid="lang-donut">
+    <circle cx="258" cy="125" r="52" fill="none" stroke="#f34b7d" stroke-width="14" stroke-dasharray="188.938 326.726" stroke-dashoffset="-0.000" transform="rotate(-90 258 125)" />
+    <circle cx="258" cy="125" r="52" fill="none" stroke="#7355dd" stroke-width="14" stroke-dasharray="125.410 326.726" stroke-dashoffset="-188.938" transform="rotate(-90 258 125)" />
+    <circle cx="258" cy="125" r="52" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="10.055 326.726" stroke-dashoffset="-314.348" transform="rotate(-90 258 125)" />
+    <circle cx="258" cy="125" r="52" fill="none" stroke="#a18cd1" stroke-width="14" stroke-dasharray="2.322 326.726" stroke-dashoffset="-324.403" transform="rotate(-90 258 125)" />
+  </g>
+</svg>
