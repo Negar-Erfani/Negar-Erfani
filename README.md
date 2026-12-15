@@ -16,7 +16,7 @@
 class Negar:
     university  = "Isfahan University of Technology ([IUT](https://english.iut.ac.ir/))"
     major       = "Computer Engineering"
-    languages   = "Python", "C", "C++", "SQL"
+    languages   = "Python", "C", "C++", "C#", "SQL"
     currently   = "Learning & Building 🚀"
     fun_fact    = "I think in loops and dream in functions 💡"
 ```
@@ -31,6 +31,7 @@ class Negar:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 <!-- Tools -->
@@ -59,7 +60,7 @@ class Negar:
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Negar-Erfani&show_icons=true&theme=tokyonight&border_color=a18cd1&hide_border=false&count_private=true&card_width=460&border_radius=6" width="58%" />&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Negar-Erfani&layout=donut&theme=tokyonight&border_color=a18cd1&border_radius=6" width="40%" />
+<img src="./assets/top-langs.svg" alt="Most Used Languages" width="40%" />
 
 </div>
 
